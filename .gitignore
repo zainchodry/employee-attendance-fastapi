@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# FastAPI / Uvicorn logs
+*.log
+*.pid
+
+# SQLite database files
+*.db
+*.sqlite3
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Mypy / Pytest / Coverage
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Environment variables
+.env
+.env.*
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Jupyter / Notebook
+.ipynb_checkpoints/
+
+# Local project files
+*.bak
+*.swp
